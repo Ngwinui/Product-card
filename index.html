@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hackathon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="card">
+    <div class="image-container">
+      <img src="image.png" alt="Adidas T-Shirt" />
+      <div class="overlay">
+        <button id="viewDetailsBtn">VIEW DETAILS</button>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="title-row">
+        <h3>Adidas Originals</h3>
+        <span class="price">$39</span>
+      </div>
+
+      <p class="subtitle">Men's running shirt</p>
+
+      <div class="section">
+        <strong>SIZES</strong>
+        <p>XS, S, M, L, XL, XXL</p>
+      </div>
+
+      <div class="section">
+        <strong>COLORS</strong>
+        <div class="colors">
+          <span class="color blue"></span>
+          <span class="color red"></span>
+          <span class="color white"></span>
+          <span class="color green"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Details Modal -->
+  <div class="modal" id="productModal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+
+      <h2>Adidas Originals</h2>
+      <p><strong>Price:</strong> $39</p>
+      <p><strong>Category:</strong> Men's running shirt</p>
+      <p><strong>Available Sizes:</strong> XS, S, M, L, XL, XXL</p>
+      <p><strong>Available Colors:</strong> Blue, Red, White, Green</p>
+
+      <p class="description">
+        This Adidas Originals running shirt is designed for comfort and
+        performance. Lightweight, breathable, and perfect for everyday wear
+        or training.
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
